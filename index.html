@@ -1,0 +1,183 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Mono&display=swap" rel="stylesheet"> 
+  <title>MIXED FEELINGS Instagram reminder <3</title>
+  
+  <style>
+    /* Basic Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Inter", sans-serif;
+    }
+
+    body {
+      margin: 10px;
+      background: #2D0F64;
+      background: linear-gradient(90deg,rgba(45, 15, 100, 1) 0%, rgba(32, 32, 32, 1) 100%);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      color: #dad0fa;     /* optional text color */
+      text-align: center;
+    }
+
+    h1 {
+      font-family: 'Noto Mono', monospace;
+      font-size: 2rem;
+      margin-bottom: 2.5rem;
+    }
+
+    button {
+      font-family: 'Noto Mono', monospace;
+      background-color: rgba(0, 0, 0, 0.4);
+      border: solid;
+      color: #e4dcfe;
+      border-width: 2px;
+      padding: 0.9rem 2rem;
+      border-radius: 1rem;
+      font-size: 1.0rem;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.6);
+    }
+
+    button:hover {
+      background-color: rgba(0, 0, 0, 0.6);
+      transform: translateY(-2px);
+    }
+
+    button:active {
+      transform: translateY(0);
+    }
+
+    footer {
+      position: absolute;
+      bottom: 10px;
+      font-size: 0.8rem;
+      opacity: 0.8;
+    }
+
+    #img-logo {
+      width: 25%;
+      height: auto;
+    }
+    
+    #img-cover {
+      width: 15%;
+      height: auto;
+      border: solid;
+      border-color: #dad0fa;
+      margin-bottom: 30px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.6);
+    }
+    
+    #button-div {
+      display: flex;
+      flex-direction: row;
+      gap: 10px; /* Space between buttons */
+      align-items: center;
+    }
+    
+    .text-div {
+      font-family: 'Noto Mono', monospace;
+      font-size: 16px; /* adjust as needed */
+      max-width: 33%;        /* 1/3 of total width */
+      text-align: center;        /* center the text itself */
+      line-height: 1.6;          /* nicer spacing */
+      margin-bottom: 20px;    
+    }
+    
+    .info-div {
+      font-family: 'Noto Mono', monospace;
+      font-size: 11px; /* adjust as needed */
+      max-width: 33%;        /* 1/3 of total width */
+      text-align: center;        /* center the text itself */
+      line-height: 1.6;          /* nicer spacing */
+      margin-top: 20px;    
+    }
+    
+    /* Tablets: make the image take up 50% of the width */
+    @media (max-width: 1024px) {
+      #img-logo {
+        width: 40%;
+      }
+      #img-cover {
+        width: 20%;
+      }
+      .text-div {
+        max-width: 50%
+      }
+      .info-div {
+        max-width: 50%
+      }
+    }
+
+    /* Smartphones: make it take up 80% of the width */
+    @media (max-width: 600px) {
+      #img-logo {
+        width: 70%;
+      }
+      #img-cover {
+        width: 40%;
+      }
+      .text-div {
+        max-width: 80%
+      }
+      .info-div {
+        max-width: 80%
+      }
+    }
+  }  
+</style>
+</head>
+<body>
+  <img src=".\images\MF_logo_download_gate.png"
+       alt="MIXED FEELINGS"
+       id="img-logo"/>
+      
+  <img src=".\images\cover.jpg"
+       alt="OMG"
+       id="img-cover"
+  
+  <h1>Hey there!</h1>
+  <div class="text-div">
+    MIXED FEELINGS here :)
+    <br><br>
+
+    SoundCloud refuses my original remix
+    of this track so I had to create a fallback version
+    where I pitch the whole track down to trick the algorithm.
+    Since I want you to be able to download the original remix
+    aswell as the SoundCloud version here are both versions.
+    <br><br>
+    Enjoy <3
+  </div>
+  <div id="button-div">
+    <button id="btnOrigSong">Original Version</button>
+    <button id="btnPitchedSong">SoundCloud Version</button>
+  </div>
+  <!-- <footer>© 2026 MIXED FEELINGS</footer> -->
+
+  <script>
+    const button = document.getElementById('btnOrigSong');
+    button.addEventListener('click', () => {
+     window.open('https://hypeddit.com/3kcdpu', '_blank');
+    );
+
+    
+    const button = document.getElementById('btnPitchedSong');
+    button.addEventListener('click', () => {
+     window.open('https://hypeddit.com/3kcdpu', '_blank');
+    );
+  </script>
+</body>
+</html>
